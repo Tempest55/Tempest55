@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **Tempest55/Tempest55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+## Hi 👋, I'm Tempest55
+
+A passionate full-stack developer from China.
+
+---
+
+### My Top Languages
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Tempest55&layout=compact&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+
+---
